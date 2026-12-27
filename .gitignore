@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Redundant archives & temporary files
+Swift_LightCurves.zip
+*.tmp
+.DS_Store
+Thumbs.db
